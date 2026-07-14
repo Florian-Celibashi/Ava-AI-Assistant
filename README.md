@@ -37,10 +37,11 @@
 cd backend
 python -m venv venv && source venv/bin/activate
 pip install -r requirements.txt
+cp .env.example .env
 
 # Frontend
 cd ../frontend
-npm install
+npm ci
 ```
 
 ## 🔐 Configuration
@@ -65,6 +66,20 @@ OPENAI_TIMEOUT_SECONDS=45
 # Local dev uses /api proxy to backend:
 VITE_BACKEND_URL=http://localhost:8000
 ```
+
+## ✅ Quality checks
+
+```bash
+# Retrieval unit tests
+python -m unittest discover -s tests -v
+
+# Frontend lint and production build
+npm ci --prefix frontend
+npm run lint --prefix frontend
+npm run build --prefix frontend
+```
+
+GitHub Actions runs the same checks for every pull request and push to `main`.
 
 ## 📁 Folder Structure
 ```
