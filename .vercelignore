@@ -6,3 +6,6 @@ backend/venv
 frontend/node_modules
 frontend/.env
 backend/.env
+.github
+scripts
+tests
