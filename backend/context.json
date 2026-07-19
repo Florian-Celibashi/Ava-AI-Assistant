@@ -1,15 +1,18 @@
 {
     "name": "Florian",
     "last_name": "Celibashi",
-    "bio": "Full-Stack Developer focused on building real products with clean, scalable architecture. Always exploring AI, automation, and the edge of what is possible.",
-    "career_objective": "Seeking software engineering and AI engineering internships where I can contribute to real products, focus on clean architecture, and continue growing through practical execution.",
+    "bio": "Computer science student and backend/full-stack builder focused on reliable AI-enabled products, evaluation, and practical execution.",
+    "career_objective": "Seeking paid software engineering, AI engineering, and technical product internships where I can ship real systems, learn from strong teams, and grow through practical execution.",
     "location": "Tampa, Florida",
+    "work_authorization": "Authorized to work in the United States without employer sponsorship.",
+    "availability": "Available full-time for Summer 2027 and January through April 2027; willing to relocate to New York City and open to remote United States roles.",
     "resume": "https://florians-resume.vercel.app",
     "contact": {
         "email": "florian.celibashi@icloud.com",
         "github": "https://github.com/Florian-Celibashi",
         "linkedin": "https://www.linkedin.com/in/florian-celibashi-88957335a",
-        "phone_number": "727-283-9003"
+        "phone_number": "727-283-9003",
+        "recruiter_summary": "Recruiters can find Florian on LinkedIn at linkedin.com/in/florian-celibashi-88957335a."
     },
     "skills": {
         "languages": [
@@ -77,6 +80,10 @@
                 "Tailwind",
                 "Render",
                 "Vercel"
+            ],
+            "highlights": [
+                "Grounds answers in a curated resume knowledge base with in-memory BM25-style retrieval.",
+                "Testing and reliability controls include Pydantic validation, bounded chat context, TTL caching, health and readiness endpoints, 10 automated tests, a 13-case offline retrieval benchmark, and GitHub Actions CI."
             ]
         },
         {
@@ -93,6 +100,10 @@
                 "Headless UI",
                 "React Icons"
             ],
+            "highlights": [
+                "Uses a deterministic game engine covered by 10 automated tests.",
+                "Ships through a clean lint, build, dependency-audit, and GitHub Actions CI workflow."
+            ],
             "link": "https://florians-blackjack.vercel.app"
         },
         {
@@ -107,7 +118,7 @@
             ],
             "highlights": [
                 "Built a class-organized academic resource platform with structured browsing and search.",
-                "Implemented a server-validated upload workflow using Supabase quarantine/public storage and uploader-level ownership.",
+                "Implemented a server-validated quarantine-to-public upload workflow with metadata and size validation.",
                 "Added a malware-scanning pipeline using VirusTotal before public file release."
             ],
             "link": "https://notelink-seven.vercel.app"
@@ -120,15 +131,19 @@
                 "Mineflayer",
                 "OpenAI API",
                 "JavaScript"
+            ],
+            "highlights": [
+                "Uses modular behaviors, bounded memory, cooldown controls, and safe shutdown.",
+                "Automated quality proof includes 11 passing tests, GitHub Actions CI, and dependency auditing."
             ]
         }
     ],
     "education": [
         {
-            "institution": "University of South Florida",
+            "institution": "University of South Florida (USF)",
             "degree": "Bachelor of Science in Computer Science",
             "grad_date": "December 2027",
-            "gpa": "3.64"
+            "gpa": "3.61"
         },
         {
             "institution": "Hillsborough Community College",
@@ -139,7 +154,18 @@
     ],
     "experience": [
         {
-            "role": "AI Trainer",
+            "role": "Generalist Expert (Contractor)",
+            "company": "Mercor",
+            "location": "Remote",
+            "start_date": "May 2026",
+            "end_date": "Present",
+            "responsibilities": [
+                "Perform AI evaluation of generated presentation and design outputs against detailed content quality, visual hierarchy, template adherence, organization, and overall effectiveness rubrics.",
+                "Rank multi-output design sets and write evidence-based rationales for human-feedback AI training."
+            ]
+        },
+        {
+            "role": "AI Fellow (AI Evaluation Specialist)",
             "company": "Handshake AI",
             "location": "Remote",
             "start_date": "November 2025",
@@ -154,7 +180,8 @@
             "role": "IT Operations Specialist",
             "company": "Infotect Design Solutions",
             "responsibilities": [
-                "Supported daily IT operations, handling service tickets, data audits, and process documentation."
+                "Coordinated, prioritized, and dispatched more than 100 support tickets per week with follow-ups and escalations.",
+                "Built Excel KPI and trend reports plus a standardized CRM reference for more than 50 client records."
             ],
             "end_date": "March 2024",
             "start_date": "August 2023",

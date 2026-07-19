@@ -10,6 +10,35 @@ from typing import Any, Iterable, List
 
 
 TOKEN_PATTERN = re.compile(r"[a-z0-9][a-z0-9+#\-.]*")
+TOKEN_PART_PATTERN = re.compile(r"[+#.\-]+")
+STOPWORDS = {
+    "a",
+    "an",
+    "and",
+    "are",
+    "at",
+    "can",
+    "do",
+    "does",
+    "for",
+    "from",
+    "has",
+    "have",
+    "how",
+    "in",
+    "is",
+    "it",
+    "of",
+    "on",
+    "the",
+    "to",
+    "what",
+    "when",
+    "where",
+    "will",
+    "with",
+    "florian",
+}
 
 
 def _normalize_text(value: str) -> str:
@@ -17,7 +46,28 @@ def _normalize_text(value: str) -> str:
 
 
 def _tokenize(value: str) -> List[str]:
-    return TOKEN_PATTERN.findall(value.lower())
+    tokens: List[str] = []
+    for match in TOKEN_PATTERN.findall(value.lower()):
+        variants = [match]
+        variants.extend(part for part in TOKEN_PART_PATTERN.split(match) if part)
+        for variant in variants:
+            if variant in STOPWORDS:
+                continue
+            tokens.append(variant)
+            if (
+                len(variant) > 4
+                and variant.endswith("s")
+                and not variant.endswith(("ss", "us", "is"))
+            ):
+                tokens.append(variant[:-1])
+            if len(variant) > 5 and variant.endswith("ing"):
+                stem = variant[:-3]
+                if len(stem) > 3 and len(stem) >= 2 and stem[-1] == stem[-2]:
+                    stem = stem[:-1]
+                tokens.append(stem)
+            if len(variant) > 4 and variant.endswith("ed"):
+                tokens.append(variant[:-2])
+    return tokens
 
 
 def _flatten_context(data: Any, prefix: str = "") -> Iterable[str]:
@@ -55,6 +105,40 @@ def _build_chunks(lines: List[str], *, target_chars: int = 650, overlap_lines: i
 
     if current:
         chunks.append("\n".join(current))
+
+    return chunks
+
+
+def _build_semantic_chunks(data: Any, *, target_chars: int = 900) -> List[str]:
+    """Keep related records together instead of splitting on arbitrary character boundaries."""
+    if not isinstance(data, dict):
+        return _build_chunks(list(_flatten_context(data)), target_chars=target_chars)
+
+    root_lines: List[str] = []
+    chunks: List[str] = []
+
+    for key, value in data.items():
+        if isinstance(value, list) and value and any(
+            isinstance(item, (dict, list)) for item in value
+        ):
+            for idx, item in enumerate(value):
+                item_lines = list(_flatten_context(item, f"{key}[{idx}]"))
+                chunks.extend(
+                    _build_chunks(item_lines, target_chars=target_chars, overlap_lines=2)
+                )
+            continue
+
+        if isinstance(value, (dict, list)):
+            section_lines = list(_flatten_context(value, key))
+            chunks.extend(
+                _build_chunks(section_lines, target_chars=target_chars, overlap_lines=2)
+            )
+            continue
+
+        root_lines.extend(_flatten_context(value, key))
+
+    if root_lines:
+        chunks.insert(0, "\n".join(root_lines))
 
     return chunks
 
@@ -140,6 +224,5 @@ def build_context_index(context_path: Path) -> ContextIndex:
     with context_path.open("r", encoding="utf-8") as handle:
         context_obj = json.load(handle)
 
-    lines = list(_flatten_context(context_obj))
-    chunks = _build_chunks(lines)
+    chunks = _build_semantic_chunks(context_obj)
     return ContextIndex(chunks)

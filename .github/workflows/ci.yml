@@ -15,10 +15,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Setup Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.11"
           cache: pip
@@ -30,8 +30,11 @@ jobs:
       - name: Run retrieval tests
         run: python -m unittest discover -s tests -v
 
+      - name: Run offline retrieval benchmark
+        run: python scripts/evaluate_retrieval.py --require-hit-at-3 1.0 --require-mrr 0.85
+
       - name: Setup Node
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: 20
           cache: npm

@@ -1,0 +1,67 @@
+[
+  {
+    "id": "usf_gpa",
+    "query": "What is Florian's current USF GPA?",
+    "expected_text": "3.61"
+  },
+  {
+    "id": "graduation_date",
+    "query": "When does Florian graduate from the University of South Florida?",
+    "expected_text": "December 2027"
+  },
+  {
+    "id": "work_authorization",
+    "query": "Will Florian need employer sponsorship to work in the United States?",
+    "expected_text": "without employer sponsorship"
+  },
+  {
+    "id": "availability",
+    "query": "Is Florian available for a full-time Summer 2027 internship?",
+    "expected_text": "Available full-time for Summer 2027"
+  },
+  {
+    "id": "mercor_evaluation",
+    "query": "What kind of AI evaluation work does Florian do at Mercor?",
+    "expected_text": "visual hierarchy"
+  },
+  {
+    "id": "handshake_multimodal",
+    "query": "Has Florian evaluated audio and video AI outputs?",
+    "expected_text": "audio, and video"
+  },
+  {
+    "id": "infotect_scale",
+    "query": "How many IT support tickets did Florian coordinate each week?",
+    "expected_text": "more than 100 support tickets"
+  },
+  {
+    "id": "ava_retrieval",
+    "query": "How does Ava ground recruiter answers?",
+    "expected_text": "BM25-style retrieval"
+  },
+  {
+    "id": "ava_quality",
+    "query": "What testing and reliability controls does Ava have?",
+    "expected_text": "13-case offline retrieval benchmark"
+  },
+  {
+    "id": "notelink_security",
+    "query": "How does NoteLink check uploaded files for malware?",
+    "expected_text": "VirusTotal"
+  },
+  {
+    "id": "buddybot_quality",
+    "query": "What automated quality proof exists for BuddyBot?",
+    "expected_text": "11 passing tests"
+  },
+  {
+    "id": "blackjack_quality",
+    "query": "Does the Blackjack project have deterministic tests?",
+    "expected_text": "10 automated tests"
+  },
+  {
+    "id": "contact_linkedin",
+    "query": "Where can a recruiter find Florian on LinkedIn?",
+    "expected_text": "linkedin.com/in/florian-celibashi-88957335a"
+  }
+]

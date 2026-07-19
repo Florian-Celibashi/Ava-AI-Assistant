@@ -3,7 +3,14 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
-from backend.context_index import ContextIndex, _build_chunks, _flatten_context, build_context_index
+from backend.context_index import (
+    ContextIndex,
+    _build_chunks,
+    _build_semantic_chunks,
+    _flatten_context,
+    _tokenize,
+    build_context_index,
+)
 
 
 class ContextIndexTests(unittest.TestCase):
@@ -61,6 +68,33 @@ class ContextIndexTests(unittest.TestCase):
         lines = list(_flatten_context({"skills": ["Python"]}))
 
         self.assertEqual(lines, ["skills[0]: Python"])
+
+    def test_semantic_chunks_keep_project_name_with_highlights(self):
+        chunks = _build_semantic_chunks({
+            "projects": [
+                {
+                    "name": "Ava AI Assistant",
+                    "highlights": ["Uses BM25-style retrieval", "Includes six tests"],
+                },
+                {
+                    "name": "BuddyBot",
+                    "highlights": ["Includes 11 tests"],
+                },
+            ]
+        })
+
+        ava_chunk = next(chunk for chunk in chunks if "Ava AI Assistant" in chunk)
+        self.assertIn("BM25-style retrieval", ava_chunk)
+        self.assertIn("six tests", ava_chunk)
+        self.assertNotIn("BuddyBot", ava_chunk)
+
+    def test_tokenize_adds_compound_and_singular_variants(self):
+        tokens = _tokenize("LinkedIn.com grounds tests")
+
+        self.assertIn("linkedin.com", tokens)
+        self.assertIn("linkedin", tokens)
+        self.assertIn("ground", tokens)
+        self.assertIn("test", tokens)
 
 
 if __name__ == "__main__":
