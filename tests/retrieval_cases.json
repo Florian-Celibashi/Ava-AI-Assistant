@@ -2,7 +2,7 @@
   {
     "id": "usf_gpa",
     "query": "What is Florian's current USF GPA?",
-    "expected_text": "3.61"
+    "expected_text": "3.6"
   },
   {
     "id": "graduation_date",
@@ -22,7 +22,7 @@
   {
     "id": "mercor_evaluation",
     "query": "What kind of AI evaluation work does Florian do at Mercor?",
-    "expected_text": "visual hierarchy"
+    "expected_text": "visual-design and content-quality expertise"
   },
   {
     "id": "handshake_multimodal",
@@ -32,7 +32,7 @@
   {
     "id": "infotect_scale",
     "query": "How many IT support tickets did Florian coordinate each week?",
-    "expected_text": "more than 100 support tickets"
+    "expected_text": "more than 100 tickets per week"
   },
   {
     "id": "ava_retrieval",
@@ -42,7 +42,7 @@
   {
     "id": "ava_quality",
     "query": "What testing and reliability controls does Ava have?",
-    "expected_text": "13-case offline retrieval benchmark"
+    "expected_text": "19-case offline retrieval benchmark"
   },
   {
     "id": "notelink_security",
@@ -63,5 +63,35 @@
     "id": "contact_linkedin",
     "query": "Where can a recruiter find Florian on LinkedIn?",
     "expected_text": "linkedin.com/in/florian-celibashi-88957335a"
+  },
+  {
+    "id": "shpe_judging_lead",
+    "query": "What did Florian do as Hackabull Judging Lead?",
+    "expected_text": "Created a judging system"
+  },
+  {
+    "id": "blackjack_usage",
+    "query": "How many players and completed games has Florian's Blackjack project logged?",
+    "expected_text": "2,474 completed games"
+  },
+  {
+    "id": "tarot_terminal",
+    "query": "What is Florian's Tarot Terminal project?",
+    "expected_text": "78-card tarot deck"
+  },
+  {
+    "id": "summer_2027_focus",
+    "query": "What Summer 2027 internship roles is Florian targeting?",
+    "expected_text": "Backend Engineering Internship"
+  },
+  {
+    "id": "resume_pdf",
+    "query": "Where can a recruiter open Florian's resume PDF?",
+    "expected_text": "florians-resume.vercel.app/resume.pdf"
+  },
+  {
+    "id": "notelink_adoption",
+    "query": "Who uses Florian's NoteLink project?",
+    "expected_text": "niche external community"
   }
 ]

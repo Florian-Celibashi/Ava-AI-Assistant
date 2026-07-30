@@ -1,12 +1,13 @@
 {
     "name": "Florian",
     "last_name": "Celibashi",
-    "bio": "Computer science student and backend/full-stack builder focused on reliable AI-enabled products, evaluation, and practical execution.",
-    "career_objective": "Seeking paid software engineering, AI engineering, and technical product internships where I can ship real systems, learn from strong teams, and grow through practical execution.",
+    "bio": "University of South Florida computer science student graduating in December 2027. Backend and full-stack builder with applied AI evaluation experience and a focus on reliable, practical products.",
+    "career_objective": "Seeking Summer 2027 backend, full-stack, AI product, and applied AI internships where I can ship real systems, learn from strong teams, and grow through practical execution.",
     "location": "Tampa, Florida",
     "work_authorization": "Authorized to work in the United States without employer sponsorship.",
     "availability": "Available full-time for Summer 2027 and January through April 2027; willing to relocate to New York City and open to remote United States roles.",
-    "resume": "https://florians-resume.vercel.app",
+    "portfolio": "https://florians-resume.vercel.app",
+    "resume": "https://florians-resume.vercel.app/resume.pdf",
     "contact": {
         "email": "florian.celibashi@icloud.com",
         "github": "https://github.com/Florian-Celibashi",
@@ -26,7 +27,7 @@
         ],
         "frontend": [
             "React",
-            "Tailwind",
+            "Tailwind CSS",
             "Vite",
             "HTML/CSS"
         ],
@@ -70,25 +71,28 @@
     "projects": [
         {
             "name": "Ava AI Assistant",
-            "description": "AI copilot that represents Florian professionally to recruiters and collaborators.",
+            "description": "Retrieval-grounded, recruiter-facing AI assistant that answers questions about Florian's background from a curated professional knowledge base.",
             "technologies": [
                 "Node.js",
                 "Python",
                 "FastAPI",
                 "OpenAI API",
                 "React",
-                "Tailwind",
+                "Tailwind CSS",
+                "Vite",
                 "Render",
                 "Vercel"
             ],
             "highlights": [
                 "Grounds answers in a curated resume knowledge base with in-memory BM25-style retrieval.",
-                "Testing and reliability controls include Pydantic validation, bounded chat context, TTL caching, health and readiness endpoints, 10 automated tests, a 13-case offline retrieval benchmark, and GitHub Actions CI."
-            ]
+                "Designed the end-to-end recruiter demo and iterated on retrieval and prompt quality.",
+                "Testing and reliability controls include Pydantic validation, bounded chat context, TTL caching, health and readiness endpoints, 10 automated tests, a 19-case offline retrieval benchmark, and GitHub Actions CI."
+            ],
+            "link": "https://ava-ai-assistant-eight.vercel.app"
         },
         {
             "name": "Blackjack Online Game",
-            "description": "Browser-based blackjack game with smooth animations, ambient audio, and streak tracking.",
+            "description": "Responsive browser blackjack game with persistent guest profiles, onboarding, stat tracking, and a global leaderboard.",
             "technologies": [
                 "Node.js",
                 "JavaScript",
@@ -101,6 +105,7 @@
                 "React Icons"
             ],
             "highlights": [
+                "Logged 289 tracked players and 2,474 completed games.",
                 "Uses a deterministic game engine covered by 10 automated tests.",
                 "Ships through a clean lint, build, dependency-audit, and GitHub Actions CI workflow."
             ],
@@ -108,7 +113,7 @@
         },
         {
             "name": "NoteLink",
-            "description": "Class-organized academic resource platform with search, pagination, and structured browsing by school.",
+            "description": "Invite-gated academic resource-sharing platform used by USF students and a niche external community.",
             "technologies": [
                 "JavaScript",
                 "Supabase",
@@ -117,11 +122,22 @@
                 "VirusTotal"
             ],
             "highlights": [
-                "Built a class-organized academic resource platform with structured browsing and search.",
+                "Built search, pagination, ownership controls, and structured browsing.",
                 "Implemented a server-validated quarantine-to-public upload workflow with metadata and size validation.",
                 "Added a malware-scanning pipeline using VirusTotal before public file release."
             ],
             "link": "https://notelink-seven.vercel.app"
+        },
+        {
+            "name": "Tarot Terminal",
+            "description": "Typing-first Codex Challenge experience combining a 78-card tarot deck with compact multi-turn context; its interaction model later inspired Tarot, a ChatGPT app.",
+            "technologies": [
+                "JavaScript",
+                "Express",
+                "OpenAI API",
+                "Vercel"
+            ],
+            "link": "https://github.com/Florian-Celibashi/tarot-ai-web"
         },
         {
             "name": "BuddyBot 2.0",
@@ -136,6 +152,14 @@
                 "Uses modular behaviors, bounded memory, cooldown controls, and safe shutdown.",
                 "Automated quality proof includes 11 passing tests, GitHub Actions CI, and dependency auditing."
             ]
+        },
+        {
+            "name": "RIP Sora Web",
+            "description": "Creative image and video media wall built as an applied AI and visual-tooling project."
+        },
+        {
+            "name": "AI Food Calorie Estimator",
+            "description": "Quantity-aware nutrition estimation tool built as an applied AI project."
         }
     ],
     "education": [
@@ -143,10 +167,10 @@
             "institution": "University of South Florida (USF)",
             "degree": "Bachelor of Science in Computer Science",
             "grad_date": "December 2027",
-            "gpa": "3.61"
+            "gpa": "3.6"
         },
         {
-            "institution": "Hillsborough Community College",
+            "institution": "Hillsborough College",
             "degree": "Associate Degree in Computer Science",
             "grad_date": "May 2025",
             "gpa": "3.77"
@@ -154,34 +178,47 @@
     ],
     "experience": [
         {
-            "role": "Generalist Expert (Contractor)",
+            "role": "Generalist Expert",
             "company": "Mercor",
+            "employment_type": "Contractor",
             "location": "Remote",
             "start_date": "May 2026",
             "end_date": "Present",
             "responsibilities": [
-                "Perform AI evaluation of generated presentation and design outputs against detailed content quality, visual hierarchy, template adherence, organization, and overall effectiveness rubrics.",
-                "Rank multi-output design sets and write evidence-based rationales for human-feedback AI training."
+                "Provide visual-design and content-quality expertise to improve generative AI models for a leading AI lab.",
+                "Produce consistent, evidence-based assessments and written rationales under detailed quality criteria and strict confidentiality requirements."
             ]
         },
         {
             "role": "AI Fellow (AI Evaluation Specialist)",
-            "company": "Handshake AI",
+            "company": "Handshake",
             "location": "Remote",
             "start_date": "November 2025",
             "end_date": "Present",
             "responsibilities": [
-                "Evaluated multimodal AI outputs across text, image, audio, and video tasks for prompt adherence and quality.",
-                "Annotated and reviewed data for transcription, image labeling, and side-by-side model evaluation.",
+                "Evaluated multimodal AI outputs across text, image, audio, and video tasks for prompt adherence, quality, realism, safety, and content preservation.",
+                "Annotated and reviewed data for transcription, image labeling, and side-by-side model evaluation, documenting decisions with written rationales.",
                 "Created synthetic chat interactions and reverse-engineered prompts to support AI training workflows."
+            ]
+        },
+        {
+            "role": "Judging Lead",
+            "company": "Society of Hispanic Professional Engineers (SHPE)",
+            "start_date": "January 2026",
+            "end_date": "May 2026",
+            "responsibilities": [
+                "Created a judging system for Hackabull, including the evaluation workflow, scoring rubric, and instructions.",
+                "Recruited and coordinated professionals from companies including OpenAI, Apple, Amazon, Microsoft, and more.",
+                "Supported cross-functional teams across web development, logistics, and day-of operations."
             ]
         },
         {
             "role": "IT Operations Specialist",
             "company": "Infotect Design Solutions",
+            "location": "Tampa, Florida",
             "responsibilities": [
-                "Coordinated, prioritized, and dispatched more than 100 support tickets per week with follow-ups and escalations.",
-                "Built Excel KPI and trend reports plus a standardized CRM reference for more than 50 client records."
+                "Served as first point of contact during shifts; created, triaged, prioritized, and dispatched more than 100 tickets per week, coordinating follow-ups and escalations through resolution.",
+                "Built Excel-based KPI and trend reporting to track technician productivity and ticket throughput, and delivered daily status updates to management."
             ],
             "end_date": "March 2024",
             "start_date": "August 2023",
@@ -190,8 +227,9 @@
         {
             "role": "IT Operations Intern",
             "company": "Infotect Design Solutions",
+            "location": "Tampa, Florida",
             "responsibilities": [
-                "Wrote internal documentation to help standardize workflows and improve team consistency."
+                "Created a standardized CRM client quick-reference template and populated more than 50 client records to streamline call intake and technician handoffs."
             ],
             "end_date": "August 2023",
             "start_date": "July 2023",
@@ -201,13 +239,13 @@
     "organizations": [
         {
             "name": "Society of Hispanic Professional Engineers (SHPE) - USF Chapter",
-            "role": "Tech Team Member",
+            "role": "Tech Team Member and Hackabull Judging Lead",
             "start_date": "2025",
             "end_date": "Present",
             "highlights": [
-                "Contributed to Hackabull planning and execution through judging logistics, workshops, web support, and sponsor coordination.",
-                "Worked closely with the Tech VP on operations and organizational planning.",
-                "Helped recruit 20+ judges from companies including Apple, Meta, Amazon, Microsoft, and Bank of America."
+                "Created the Hackabull judging workflow, scoring rubric, and instructions.",
+                "Recruited and coordinated professionals from companies including OpenAI, Apple, Amazon, Microsoft, and more.",
+                "Supported web development, logistics, and day-of operations."
             ]
         }
     ],
@@ -215,12 +253,13 @@
         {
             "name": "Hackabull",
             "organization": "SHPE USF",
-            "role": "Tech Team Contributor / Judging Operations Support",
+            "role": "Judging Lead",
+            "start_date": "January 2026",
+            "end_date": "May 2026",
             "highlights": [
-                "Helped recruit 20+ judges, including software engineers and professionals from Apple, Meta, Amazon, Microsoft, and Bank of America.",
-                "Helped bring Linda, a USF alum and LinkedIn creator, as an in-person judge.",
-                "Authored the judging rubric and helped define judging procedures and documentation.",
-                "Supported logistics, workshops, info sessions, partnerships, and web-related work for the hackathon."
+                "Created the judging system, evaluation workflow, scoring rubric, and instructions.",
+                "Recruited and coordinated professionals from companies including OpenAI, Apple, Amazon, Microsoft, and more.",
+                "Supported cross-functional teams across web development, logistics, and day-of operations."
             ]
         }
     ],
@@ -243,16 +282,24 @@
     },
     "internship_focus": {
         "target_roles": [
-            "Software Engineering Internship",
-            "AI Engineering Internship"
+            "Backend Engineering Internship",
+            "Full-Stack Engineering Internship",
+            "AI Product Internship",
+            "Applied AI Internship"
         ],
         "preferences": [
             "Working on real products",
             "Clean architecture and scalable systems",
-            "Practical execution and continuous technical growth"
+            "Practical execution and continuous technical growth",
+            "Open to Tampa, remote, and relocation opportunities"
         ]
     },
     "notes": {
-        "scope": "Primary context for resume-aligned recruiter conversations."
+        "scope": "Primary context for resume-aligned recruiter conversations.",
+        "last_updated": "July 30, 2026",
+        "sources": [
+            "Current resume published at florians-resume.vercel.app/resume.pdf",
+            "LinkedIn profile reviewed July 30, 2026"
+        ]
     }
 }

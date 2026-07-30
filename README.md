@@ -7,7 +7,7 @@
 
 ## ✨ Key Features
 - **Context-aware replies** – Local BM25-style chunk retrieval keeps answers grounded in Florian's experience without extra embedding latency.
-- **Measured retrieval quality** – Ten automated tests and a deterministic, API-free 13-case benchmark check recruiter questions against labeled context targets and gate CI on hit@3 and mean reciprocal rank.
+- **Measured retrieval quality** – Ten automated tests and a deterministic, API-free 19-case benchmark check recruiter questions against labeled context targets and gate CI on hit@3 and mean reciprocal rank.
 - **Modern chat interface** – Responsive React UI with auto-scroll, typing indicators, and avatar branding.
 - **Conversation continuity** – Frontend sends bounded chat history so answers remain consistent across turns.
 - **Configurable OpenAI access** – Environment variables control model, API keys, CORS origins, and cache behavior.
@@ -87,7 +87,7 @@ GitHub Actions runs the same checks for every pull request and push to `main`.
 
 ### Retrieval evaluation
 
-The benchmark in `tests/retrieval_cases.json` covers education, work authorization, availability, AI-evaluation experience, operational scale, project reliability, security, and recruiter contact questions. `scripts/evaluate_retrieval.py` reports hit@1, hit@3, and mean reciprocal rank, prints every case's first relevant rank, and exits non-zero when the quality bar is missed. The current 13-case labeled baseline is 100% hit@1, 100% hit@3, and 1.000 mean reciprocal rank. This is a focused regression suite—not a claim of general semantic-search quality—and it evaluates only the local retrieval layer, so it is deterministic and does not require an OpenAI API key.
+The benchmark in `tests/retrieval_cases.json` covers education, work authorization, availability, AI-evaluation experience, operational scale, leadership, project adoption and reliability, security, recruiter contact, and resume access. `scripts/evaluate_retrieval.py` reports hit@1, hit@3, and mean reciprocal rank, prints every case's first relevant rank, and exits non-zero when the quality bar is missed. The current 19-case labeled baseline is 89.5% hit@1, 100% hit@3, and 0.947 mean reciprocal rank. This is a focused regression suite—not a claim of general semantic-search quality—and it evaluates only the local retrieval layer, so it is deterministic and does not require an OpenAI API key.
 
 ## 📁 Folder Structure
 ```

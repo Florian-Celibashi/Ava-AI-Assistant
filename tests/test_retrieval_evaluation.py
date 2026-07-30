@@ -27,10 +27,14 @@ class RetrievalEvaluationTests(unittest.TestCase):
             encoding="utf-8"
         )
 
-        self.assertIn('"gpa": "3.61"', context_text)
+        self.assertIn('"gpa": "3.6"', context_text)
         self.assertIn('"company": "Mercor"', context_text)
+        self.assertIn('"role": "Judging Lead"', context_text)
+        self.assertIn("2,474 completed games", context_text)
+        self.assertIn("florians-resume.vercel.app/resume.pdf", context_text)
         self.assertIn("without employer sponsorship", context_text)
         self.assertNotIn("uploader-level ownership", context_text)
+        self.assertNotIn('"gpa": "3.61"', context_text)
         self.assertNotIn('"gpa": "3.64"', context_text)
 
 
